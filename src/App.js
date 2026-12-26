@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import client from './Sanity/Client';
 import './App.css';
+import Profile from './Profile';
 
 const email = 'arzit43.143@gmail.com';
 const work = [
@@ -33,6 +34,7 @@ export default function App() {
       <nav>
         <b>ARIJIT PANDA</b>
         <div>
+          <a href="#about">Subject</a>
           <a href="#work">Record</a>
           <a href="#projects">Exhibits</a>
           <a href="#contact">Contact</a>
@@ -49,6 +51,8 @@ export default function App() {
         <p className="lead">Cybersecurity analyst at TCS, with a developer’s memory of where the shortcuts get taken.</p>
         <div className="stamp">APPSEC</div>
       </header>
+
+      <Profile />
 
       <section id="work">
         <Head no="1" title="Service record" />
